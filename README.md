@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890/cassim1030/ascii-roguelike/reward.svg)](https://make.fun/c/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890)
 
 make.fun entry for **When the Mountain Calls: The ASCII Roguelike**
-(`u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890`).
+([bounty page](https://make.fun/bounty/u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890),
+`u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890`).
 
 One `@` adventurer crosses a seeded mountain pass of nine connected regions,
 one keyboard turn at a time. Each seed sets one quest — recover the Sun Relic,
